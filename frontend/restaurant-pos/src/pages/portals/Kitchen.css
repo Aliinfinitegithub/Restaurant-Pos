@@ -1,0 +1,157 @@
+/* ========= Kitchen Layout ========= */
+.kitchen-container {
+  padding: 20px;
+  background: #f8f9fa;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+.kitchen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.refresh-toggle {
+  font-size: 14px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* ========= Orders Grid ========= */
+.orders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* ========= Order Card ========= */
+.order-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.2s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ========= Header ========= */
+.order-header h4 {
+  margin-bottom: 6px;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status.pending {
+  color: #ff9800;
+}
+
+.status.placed {
+  color: #2196f3;
+}
+
+.status.completed {
+  color: #4caf50;
+}
+
+/* ========= Order Items ========= */
+.order-items ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.order-items li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* ========= Dropdown Styling ========= */
+.dropdown {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* ========= Modifiers ========= */
+.modifier-box {
+  margin-top: 10px;
+}
+
+.modifier-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.modifier-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.modifier-item {
+  font-size: 14px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Selected modifier tags */
+.modifier-tags {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  background: #e3f2fd;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  color: #0d47a1;
+}
+
+/* ========= Buttons ========= */
+.assign-btn,
+.complete-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.assign-btn {
+  background-color: #1976d2;
+}
+
+.assign-btn:hover {
+  background-color: #0d47a1;
+}
+
+.complete-btn {
+  background-color: #43a047;
+}
+
+.complete-btn:hover {
+  background-color: #2e7d32;
+}
+
+.no-orders {
+  text-align: center;
+  color: #777;
+  grid-column: 1 / -1;
+}

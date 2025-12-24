@@ -1,0 +1,96 @@
+/* ========== SIDEBAR STYLES ========== */
+.pc-sidebar {
+  width: 260px;
+  background-color: #1f2a38;
+  color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1000;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+}
+
+/* Collapsed State */
+.pc-sidebar.collapsed {
+  width: 80px;
+}
+
+/* Logo Section */
+.pc-sidebar .logo {
+  padding: 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Sidebar List */
+.pc-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Sidebar List Items */
+.pc-sidebar ul li {
+  padding: 12px 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 14px; /* ✅ Added a clean professional gap between icon & text */
+  transition: all 0.2s ease;
+}
+
+/* Hover Effect */
+.pc-sidebar ul li:hover {
+  background-color: #273142;
+}
+
+/* Active Item */
+.pc-sidebar ul li.active {
+  background-color: #324259;
+  border-left: 4px solid #007bff;
+}
+
+/* Icon Styling */
+.pc-sidebar ul li i {
+  font-size: 1.2rem;
+}
+
+/* Hide Text on Collapse */
+.pc-sidebar.collapsed ul li span {
+  display: none;
+}
+
+/* Scrollbar Styling */
+.pc-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.pc-sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .pc-sidebar {
+    left: -260px;
+  }
+
+  .pc-sidebar.active {
+    left: 0;
+  }
+}
+.pc-link .pc-micon {
+  min-width: 30px; /* ensures all icons have same space */
+  display: flex;
+  justify-content: center;
+  margin-right: 8px; /* space between icon and text */
+}
+
+.pc-link .pc-mtext {
+  flex: 1;
+}

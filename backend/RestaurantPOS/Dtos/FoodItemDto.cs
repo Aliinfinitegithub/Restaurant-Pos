@@ -1,0 +1,16 @@
+﻿using Microsoft.AspNetCore.Http;
+
+namespace RestaurantPOS.DTOs
+{
+    public class FoodItemDto
+    {
+        public string Name { get; set; } = string.Empty;
+        public int CategoryId { get; set; }
+        public string Description { get; set; } = string.Empty;
+        public decimal Cost { get; set; }
+        public decimal Price { get; set; }
+
+        // Optional image for upload
+        public IFormFile? ImageFile { get; set; }
+    }
+}

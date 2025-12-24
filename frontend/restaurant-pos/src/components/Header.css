@@ -1,0 +1,205 @@
+/* ======================================================
+   PROFESSIONAL HEADER CSS
+   ====================================================== */
+
+/* Root Variables */
+:root {
+  --header-height: 60px;
+  --header-bg: rgba(255, 255, 255, 0.95);
+  --header-bg-dark: rgba(24, 24, 27, 0.95);
+  --header-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  --dropdown-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  --primary-color: #4f46e5;
+  --success-color: #22c55e;
+  --text-color: #111827;
+  --text-light: #ffffff;
+  --transition-speed: 0.3s;
+}
+
+/* Header Wrapper */
+.pc-header {
+  width: 100%;
+  height: var(--header-height);
+  background: var(--header-bg);
+  box-shadow: var(--header-shadow);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  font-family: "Inter", sans-serif;
+}
+
+/* Inner Header Wrapper */
+.header-wrapper {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Header Items List */
+.pc-header ul {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Remove border from all header list items */
+.pc-header ul li,
+.pc-header ul li a {
+  border: none;       /* Remove any border */
+  box-shadow: none;   /* Remove shadow if present */
+}
+
+/* Optional: keep spacing and hover effects without borders */
+.pc-head-link {
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: all var(--transition-speed) ease;
+}
+
+.pc-head-link:hover {
+  background-color: rgba(79, 70, 229, 0.1);
+}
+
+
+/* Header Links */
+.pc-head-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: all var(--transition-speed) ease;
+  color: var(--text-color);
+  font-size: 18px;
+}
+
+.pc-head-link:hover {
+  background-color: rgba(79, 70, 229, 0.1);
+  color: var(--primary-color);
+}
+
+/* Dropdown Menus */
+.dropdown-menu {
+  min-width: 200px;
+  background: var(--header-bg);
+  box-shadow: var(--dropdown-shadow);
+  border-radius: 12px;
+  padding: 8px 0;
+  margin-top: 6px;
+  overflow: hidden;
+  transition: all var(--transition-speed) ease;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  position: absolute;
+  z-index: 999;
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown .dropdown-menu.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  color: var(--text-color);
+  text-decoration: none;
+  transition: all var(--transition-speed) ease;
+}
+
+.dropdown-item:hover {
+  background-color: rgba(79, 70, 229, 0.05);
+  color: var(--primary-color);
+  cursor: pointer;
+}
+
+/* Search Input */
+.drp-search input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  outline: none;
+  transition: all var(--transition-speed) ease;
+}
+
+.drp-search input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
+
+/* Notification Badge */
+.badge {
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 6px;
+  border-radius: 50%;
+  background-color: var(--success-color);
+  color: var(--text-light);
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* User Profile */
+.header-user-profile .dropdown-header {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+.header-user-profile img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all var(--transition-speed) ease;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+.btn-primary:hover {
+  background-color: #4338ca;
+}
+
+/* Media Queries */
+@media (max-width: 1024px) {
+  .pc-sidebar-collapse {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .pc-mob-drp {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+}

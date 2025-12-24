@@ -1,0 +1,335 @@
+/* ============================================================
+   ULTRA PREMIUM DASHBOARD UI (Enterprise SaaS Edition 2025)
+   Glassmorphism + Neumorphism + Smooth Animations
+============================================================ */
+
+:root {
+  --bg-gradient: linear-gradient(135deg, #eef2ff, #f9fafb);
+  --glass: rgba(255, 255, 255, 0.35);
+  --glass-dark: rgba(255, 255, 255, 0.15);
+  --border-glass: rgba(255, 255, 255, 0.25);
+
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --primary-light: #3b82f6;
+
+  --text-main: #0f172a;
+  --text-light: #64748b;
+  --text-muted: #94a3b8;
+
+  --radius: 22px;
+  --card-radius: 26px;
+
+  --transition: 0.3s ease;
+  --shadow-light: 0 10px 30px rgba(0,0,0,0.08);
+  --shadow-medium: 0 14px 40px rgba(0,0,0,0.12);
+}
+
+/* ============================================================
+   PAGE CONTAINER
+============================================================ */
+.pc-container {
+  margin-top: -80px;
+  background: var(--bg-gradient);
+  min-height: 100vh;
+  padding: 45px;
+  font-family: "Inter", sans-serif;
+  backdrop-filter: blur(15px);
+}
+
+/* Center Content */
+.pc-content {
+  max-width: 1600px;
+  margin: auto;
+}
+
+/* ============================================================
+   HEADINGS
+============================================================ */
+.breadcrumb h5 {
+  font-size: 2rem;
+  color: var(--text-main);
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.breadcrumb p {
+  font-size: 1.1rem;
+  margin-top: 6px;
+  color: var(--text-light);
+}
+
+/* ============================================================
+   GLASS CARD (Primary Component)
+============================================================ */
+.card {
+  background: var(--glass);
+  border-radius: var(--card-radius);
+  border: 1px solid var(--border-glass);
+  backdrop-filter: blur(25px);
+  padding: 0;
+  box-shadow: var(--shadow-light);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-medium);
+}
+
+/* Card Header */
+.card-header {
+  padding: 24px 30px;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header h5 {
+  font-size: 1.25rem;
+  color: var(--text-main);
+  font-weight: 700;
+}
+
+/* Card Body */
+.card-body {
+  padding: 28px 30px;
+}
+
+/* ============================================================
+   METRIC CARDS (PRO VERSION)
+============================================================ */
+.metric-card {
+  background: linear-gradient(145deg, #ffffff, #f1f5f9);
+  border-radius: var(--card-radius);
+  padding: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadow-light);
+  transition: var(--transition);
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+.metric-card:hover {
+  background: linear-gradient(145deg, #f8fafc, #ffffff);
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: var(--shadow-medium);
+}
+
+.metric-card h3 {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--text-main);
+}
+
+.metric-card p {
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+/* Icon Box */
+.icon-wrapper {
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, var(--primary), var(--primary-light));
+  color: #fff;
+  font-size: 1.9rem;
+  box-shadow: 0 8px 25px rgba(37,99,235,0.35);
+  transition: var(--transition);
+}
+
+.metric-card:hover .icon-wrapper {
+  transform: scale(1.15) rotate(6deg);
+}
+
+/* ============================================================
+   BUTTONS
+============================================================ */
+.btn-link {
+  color: var(--primary);
+  font-weight: 700;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-link:hover {
+  opacity: 0.75;
+  text-decoration: underline;
+}
+
+/* ============================================================
+   PROGRESS BAR
+============================================================ */
+.progress-bar {
+  height: 14px;
+  width: 100%;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+  transition: width 1s ease;
+}
+
+/* ============================================================
+   TABLES (Enterprise Style)
+============================================================ */
+.table-container {
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scrollbar-color: #94a3b8 transparent;
+}
+
+table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: collapse;
+}
+
+th {
+  background: #eef2ff;
+  padding: 15px 20px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+td {
+  padding: 15px 20px;
+  font-size: 0.95rem;
+  color: var(--text-main);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tr {
+  transition: var(--transition);
+}
+
+tr:hover {
+  background: #f8fafc;
+}
+
+/* Status colors */
+.status-completed td { color: #10b981; font-weight: 700; }
+.status-pending td { color: #facc15; font-weight: 700; }
+.status-cancelled td { color: #ef4444; font-weight: 700; }
+
+/* ============================================================
+   LISTS
+============================================================ */
+.customer-list li,
+.expense-list li {
+  padding: 12px 0;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 1rem;
+}
+
+/* ============================================================
+   DARK MODE (PRO ULTRA)
+============================================================ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-gradient: linear-gradient(135deg, #0f172a, #1e293b);
+    --glass: rgba(30, 41, 59, 0.55);
+    --border-glass: rgba(255,255,255,0.08);
+    --text-main: #f8fafc;
+    --text-light: #cbd5e1;
+  }
+
+  .pc-container {
+    background: var(--bg-gradient);
+  }
+
+  .card,
+  .metric-card {
+    background: rgba(30,41,59,0.55);
+    border-color: var(--border-glass);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.4);
+  }
+
+  tr:hover {
+    background: rgba(255,255,255,0.06);
+  }
+
+  .icon-wrapper {
+    box-shadow: 0 8px 32px rgba(37,99,235,0.45);
+  }
+}
+.customer-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.customer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.customer-card span {
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.customer-card:hover span {
+  color: #2563eb;
+}
+.pc-container {
+  background: linear-gradient(135deg, #f0f4ff, #e0f7ff);
+}
+/* Metric Card */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Icon Circle */
+.card-body > div:last-child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.card:hover > .card-body > div:last-child {
+  transform: rotate(15deg) scale(1.2);
+}
+
+/* Animated Counter */
+@keyframes counterAnimation {
+  from { opacity: 0; transform: translateY(10px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+.card h3 {
+  animation: counterAnimation 0.5s ease-out;
+}

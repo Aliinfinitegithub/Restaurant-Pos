@@ -1,0 +1,92 @@
+/* ========== GLOBAL BASE STYLES ========== */
+
+/* Reset + Font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #f5f7fb;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* ========== APP LAYOUT ========== */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f5f7fb;
+  transition: all 0.3s ease;
+}
+
+/* ========== MAIN CONTENT AREA ========== */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin-left: 260px; /* Matches sidebar width */
+  transition: all 0.3s ease;
+}
+
+.main-content.collapsed {
+  margin-left: 80px; /* Sidebar collapsed width */
+}
+
+/* ========== PAGE BODY CONTAINER ========== */
+.content-body {
+  flex: 1;
+  padding: 25px;
+  background-color: #f5f7fb;
+}
+
+/* ========== SCROLLBAR CUSTOMIZATION (optional) ========== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+}
+
+/* ========== UTILITY CLASSES ========== */
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.p-20 {
+  padding: 20px;
+}
+
+/* ========== RESPONSIVE LAYOUT ========== */
+@media (max-width: 992px) {
+  .main-content {
+    margin-left: 0;
+  }
+
+  .main-content.collapsed {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .content-body {
+    padding: 15px;
+  }
+}

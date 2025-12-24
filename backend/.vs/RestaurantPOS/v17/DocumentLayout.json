@@ -1,0 +1,858 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\chefcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\chefcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\migrations\\20251203104102_fhjfjhfyj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\migrations\\20251203104102_fhjfjhfyj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\paymentmethodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\paymentmethodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\models\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\models\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\expensescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\expensescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\models\\chef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\models\\chef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\modifierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\modifierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\servicetablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\servicetablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\dtos\\updatefooditemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\dtos\\updatefooditemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\fooditemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\fooditemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\models\\fooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\models\\fooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\dtos\\fooditemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\dtos\\fooditemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\ingredientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\ingredientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\models\\servicetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\models\\servicetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\migrations\\20251114133920_addcheffieldstoorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\migrations\\20251114133920_addcheffieldstoorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\dtos\\assignchefdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\dtos\\assignchefdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\controllers\\orderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\controllers\\orderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251114130537_AddCategoryIdToFoodItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251114130537_AddCategoryIdToFoodItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251114130056_AddCategoryIdToFoodItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251114130056_AddCategoryIdToFoodItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\models\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\models\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\models\\applicationuserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\models\\applicationuserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112085207_UpdateCategoryStatusToBool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251112085207_UpdateCategoryStatusToBool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\dtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\dtos\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\dtos\\categoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\dtos\\categoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112073650_FixedSeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251112073650_FixedSeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112074546_Fdthfthrth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251112074546_Fdthfthrth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112073357_SeedPOSData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251112073357_SeedPOSData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112064535_InitialSeedhlhil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251112064535_InitialSeedhlhil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112064256_FixedSeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251112064256_FixedSeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112064121_InitialSeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251112064121_InitialSeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112063202_SeedCategoriesProducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251112063202_SeedCategoriesProducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112062333_FinalSeedFix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251112062333_FinalSeedFix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112062100_InitialStaticSeedFix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251112062100_InitialStaticSeedFix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112061739_FixCategorySeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantPOS\\Migrations\\20251112061739_FixCategorySeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\migrations\\20251114130752_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\migrations\\20251114130752_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\migrations\\20251115104520_renametablenotoname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\migrations\\20251115104520_renametablenotoname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|c:\\users\\apex\\source\\repos\\restaurantpos\\restaurantpos\\migrations\\20251203062820_addcheftable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE436573-48BB-4EE4-A07F-A056E4583656}|RestaurantPOS\\RestaurantPOS.csproj|solutionrelative:restaurantpos\\migrations\\20251203062820_addcheftable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwCYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:01:34.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Program.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Program.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Program.cs",
+              "RelativeToolTip": "RestaurantPOS\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:21:32.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExpensesController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\ExpensesController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\ExpensesController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\ExpensesController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\ExpensesController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:01:54.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\Product.cs",
+              "RelativeToolTip": "RestaurantPOS\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:28:42.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\OrderItem.cs",
+              "RelativeToolTip": "RestaurantPOS\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:09:24.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\Order.cs",
+              "RelativeToolTip": "RestaurantPOS\\Models\\Order.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:44:15.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAcwI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:43:55.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChefController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\ChefController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\ChefController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\ChefController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\ChefController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:24:00.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T06:09:05.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "RestaurantPOS\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA0wB0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:29:40.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251203104102_fhjfjhfyj.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251203104102_fhjfjhfyj.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251203104102_fhjfjhfyj.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251203104102_fhjfjhfyj.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251203104102_fhjfjhfyj.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:41:02.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PaymentMethod.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\PaymentMethod.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Models\\PaymentMethod.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\PaymentMethod.cs",
+              "RelativeToolTip": "RestaurantPOS\\Models\\PaymentMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:29:27.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PaymentMethodsController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\PaymentMethodsController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\PaymentMethodsController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\PaymentMethodsController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\PaymentMethodsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:58:08.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20251203062820_AddChefTable.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251203062820_AddChefTable.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251203062820_AddChefTable.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251203062820_AddChefTable.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251203062820_AddChefTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:28:20.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAiwKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T06:30:48.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAiwNoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T06:45:53.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FoodItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\FoodItemsController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\FoodItemsController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\FoodItemsController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\FoodItemsController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAuwI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:15:15.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Chef.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\Chef.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Models\\Chef.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\Chef.cs",
+              "RelativeToolTip": "RestaurantPOS\\Models\\Chef.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:25:19.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ModifiersController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\ModifiersController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\ModifiersController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\ModifiersController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\ModifiersController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:21:14.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ServiceTablesController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\ServiceTablesController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\ServiceTablesController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\ServiceTablesController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\ServiceTablesController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAiwEAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T10:35:21.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAkwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:34:13.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UpdateFoodItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\UpdateFoodItemDto.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Dtos\\UpdateFoodItemDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\UpdateFoodItemDto.cs",
+              "RelativeToolTip": "RestaurantPOS\\Dtos\\UpdateFoodItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:32:17.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FoodItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\FoodItemDto.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Dtos\\FoodItemDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\FoodItemDto.cs",
+              "RelativeToolTip": "RestaurantPOS\\Dtos\\FoodItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:47:50.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FoodItem.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\FoodItem.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Models\\FoodItem.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\FoodItem.cs",
+              "RelativeToolTip": "RestaurantPOS\\Models\\FoodItem.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvyYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:04:29.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IngredientsController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\IngredientsController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\IngredientsController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\IngredientsController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\IngredientsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:23:24.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20251115104520_RenameTableNoToName.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251115104520_RenameTableNoToName.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251115104520_RenameTableNoToName.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251115104520_RenameTableNoToName.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251115104520_RenameTableNoToName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T10:45:20.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ServiceTable.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\ServiceTable.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Models\\ServiceTable.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\ServiceTable.cs",
+              "RelativeToolTip": "RestaurantPOS\\Models\\ServiceTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T10:28:11.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\OrderItemsController.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Controllers\\OrderItemsController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Controllers\\OrderItemsController.cs",
+              "RelativeToolTip": "RestaurantPOS\\Controllers\\OrderItemsController.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAgwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:43:53.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251114133920_AddChefFieldsToOrders.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251114133920_AddChefFieldsToOrders.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251114133920_AddChefFieldsToOrders.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251114133920_AddChefFieldsToOrders.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251114133920_AddChefFieldsToOrders.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:39:20.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\UserDto.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Dtos\\UserDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\UserDto.cs",
+              "RelativeToolTip": "RestaurantPOS\\Dtos\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:24:14.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AssignChefDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\AssignChefDto.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Dtos\\AssignChefDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\AssignChefDto.cs",
+              "RelativeToolTip": "RestaurantPOS\\Dtos\\AssignChefDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:23:55.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20251114130752_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251114130752_InitialCreate.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251114130752_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251114130752_InitialCreate.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251114130752_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:07:52.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20251114130056_AddCategoryIdToFoodItem.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251114130056_AddCategoryIdToFoodItem.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251114130056_AddCategoryIdToFoodItem.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251114130056_AddCategoryIdToFoodItem.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251114130056_AddCategoryIdToFoodItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:00:56.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20251114130537_AddCategoryIdToFoodItem.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251114130537_AddCategoryIdToFoodItem.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251114130537_AddCategoryIdToFoodItem.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251114130537_AddCategoryIdToFoodItem.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251114130537_AddCategoryIdToFoodItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:05:37.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\Category.cs",
+              "RelativeToolTip": "RestaurantPOS\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:21:49.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ApplicationRole.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\ApplicationRole.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Models\\ApplicationRole.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\ApplicationRole.cs",
+              "RelativeToolTip": "RestaurantPOS\\Models\\ApplicationRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:06:33.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ApplicationUserRole.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\ApplicationUserRole.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Models\\ApplicationUserRole.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\ApplicationUserRole.cs",
+              "RelativeToolTip": "RestaurantPOS\\Models\\ApplicationUserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:06:43.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "RestaurantPOS\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T06:30:34.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CategoryCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\CategoryCreateDto.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Dtos\\CategoryCreateDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\CategoryCreateDto.cs",
+              "RelativeToolTip": "RestaurantPOS\\Dtos\\CategoryCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:46:52.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CategoryUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\CategoryUpdateDto.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Dtos\\CategoryUpdateDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Dtos\\CategoryUpdateDto.cs",
+              "RelativeToolTip": "RestaurantPOS\\Dtos\\CategoryUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:47:14.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20251112085207_UpdateCategoryStatusToBool.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112085207_UpdateCategoryStatusToBool.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251112085207_UpdateCategoryStatusToBool.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112085207_UpdateCategoryStatusToBool.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251112085207_UpdateCategoryStatusToBool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:52:07.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20251112073650_FixedSeedData.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112073650_FixedSeedData.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251112073650_FixedSeedData.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112073650_FixedSeedData.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251112073650_FixedSeedData.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAlwFsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T07:36:50.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20251112074546_Fdthfthrth.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112074546_Fdthfthrth.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251112074546_Fdthfthrth.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112074546_Fdthfthrth.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251112074546_Fdthfthrth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T07:45:46.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20251112073357_SeedPOSData.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112073357_SeedPOSData.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251112073357_SeedPOSData.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112073357_SeedPOSData.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251112073357_SeedPOSData.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T07:33:58.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20251112064535_InitialSeedhlhil.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112064535_InitialSeedhlhil.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251112064535_InitialSeedhlhil.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112064535_InitialSeedhlhil.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251112064535_InitialSeedhlhil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:45:35.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20251112064121_InitialSeed.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112064121_InitialSeed.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251112064121_InitialSeed.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112064121_InitialSeed.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251112064121_InitialSeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:41:21.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20251112064256_FixedSeed.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112064256_FixedSeed.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251112064256_FixedSeed.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112064256_FixedSeed.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251112064256_FixedSeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:42:56.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20251112062333_FinalSeedFix.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112062333_FinalSeedFix.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251112062333_FinalSeedFix.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112062333_FinalSeedFix.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251112062333_FinalSeedFix.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:23:34.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20251112063202_SeedCategoriesProducts.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112063202_SeedCategoriesProducts.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251112063202_SeedCategoriesProducts.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112063202_SeedCategoriesProducts.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251112063202_SeedCategoriesProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:32:02.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20251112062100_InitialStaticSeedFix.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112062100_InitialStaticSeedFix.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251112062100_InitialStaticSeedFix.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112062100_InitialStaticSeedFix.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251112062100_InitialStaticSeedFix.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:21:00.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20251112061739_FixCategorySeed.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112061739_FixCategorySeed.cs",
+              "RelativeDocumentMoniker": "RestaurantPOS\\Migrations\\20251112061739_FixCategorySeed.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\Migrations\\20251112061739_FixCategorySeed.cs",
+              "RelativeToolTip": "RestaurantPOS\\Migrations\\20251112061739_FixCategorySeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:17:39.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "RestaurantPOS\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\RestaurantPOS\\RestaurantPOS\\appsettings.Development.json",
+              "RelativeToolTip": "RestaurantPOS\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T06:06:54.449Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
