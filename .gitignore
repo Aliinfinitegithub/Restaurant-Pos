@@ -1,0 +1,20 @@
+# Node
+node_modules/
+.env
+dist/
+build/
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.db
+appsettings.Development.json
+
+# Visual Studio
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
